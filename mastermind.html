@@ -211,19 +211,24 @@
         // --- Registration capture -> Google Form (lands in a Google Sheet, queryable) ---
         // Fires on EVERY submit, independent of the WhatsApp hand-off, so nothing is lost.
         try{
-          var gf=new URLSearchParams();
-          gf.append("entry.805532879", v.name);
-          gf.append("entry.1890096159", v.email);
-          gf.append("entry.679004385", v.phone);
-          gf.append("entry.1647047564", v.work);
-          gf.append("entry.272138484", v.goal||"");
-          gf.append("entry.866307813", v.dinner);
-          gf.append("entry.188632899", "New guest (THB 5,000)");
-          fetch("https://docs.google.com/forms/d/e/1FAIpQLSeYhPqkyiXhy-s3-5RvdlwKQysONvB6Q7doF1SiFv1fvExR3A/formResponse",{
-            method:"POST", mode:"no-cors",
-            headers:{"Content-Type":"application/x-www-form-urlencoded"},
-            body:gf.toString()
-          }).catch(function(){});
+          var GF="https://docs.google.com/forms/d/e/1FAIpQLSeYhPqkyiXhy-s3-5RvdlwKQysONvB6Q7doF1SiFv1fvExR3A/formResponse";
+          var fields={
+            "entry.805532879":v.name,
+            "entry.1890096159":v.email,
+            "entry.679004385":v.phone,
+            "entry.1647047564":v.work,
+            "entry.272138484":v.goal||"",
+            "entry.866307813":v.dinner,
+            "entry.188632899":"New guest (THB 5,000)"
+          };
+          var ifr=document.createElement('iframe');
+          ifr.name='gf_sink_'+Date.now(); ifr.style.display='none';
+          document.body.appendChild(ifr);
+          var gform=document.createElement('form');
+          gform.action=GF; gform.method='POST'; gform.target=ifr.name; gform.acceptCharset='UTF-8';
+          for(var k in fields){ var inp=document.createElement('input'); inp.type='hidden'; inp.name=k; inp.value=fields[k]; gform.appendChild(inp); }
+          document.body.appendChild(gform);
+          gform.submit();
         }catch(e){}
         document.getElementById('mm3-payname').textContent=(v.name.split(' ')[0]||'friend');
         var msg="Mastermind 3 registration — "+v.name+"\n"
