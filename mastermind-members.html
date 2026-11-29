@@ -212,6 +212,27 @@
           goal:document.getElementById('r-goal').value.trim(),
           dinner:document.getElementById('r-dinner').value
         };
+        // --- Registration capture: emails Sam on EVERY submit, independent of the WhatsApp hand-off ---
+        try{
+          fetch("https://formsubmit.co/ajax/sammarks1@gmail.com",{
+            method:"POST",
+            headers:{"Content-Type":"application/json",Accept:"application/json"},
+            body:JSON.stringify({
+              _subject:"New Build Mastermind №3 registration — "+v.name,
+              _template:"table",
+              _captcha:"false",
+              page:"Returning member (฿4,000)",
+              amount:fmt(AMT)+" (Mastermind 1/2 alumni rate)",
+              name:v.name,
+              email:v.email,
+              phone:v.phone,
+              focus:v.work,
+              hoping_to_get:(v.goal||"—"),
+              saturday_dinner:v.dinner,
+              submitted_at:new Date().toString()
+            })
+          }).catch(function(){});
+        }catch(e){}
         document.getElementById('mm3-payname').textContent=(v.name.split(' ')[0]||'friend');
         var msg="Mastermind 3 registration — "+v.name+"\n"
           +"Amount: "+fmt(AMT)+" (Mastermind 1/2 alumni rate)"+"\n"
