@@ -148,9 +148,9 @@
         <div class="field">
           <label for="r-dinner">Will you join the welcome dinner on Saturday night?</label>
           <select id="r-dinner" name="dinner">
-            <option value="Yes, joining dinner">Yes, count me in</option>
-            <option value="Maybe for dinner">Maybe</option>
-            <option value="Not joining dinner">Can't make the dinner</option>
+            <option value="Yes, count me in">Yes, count me in</option>
+            <option value="Maybe">Maybe</option>
+            <option value="Can't make the dinner">Can't make the dinner</option>
           </select>
         </div>
         <p id="mm3-err" class="form-error" role="alert" hidden></p>
@@ -212,17 +212,14 @@
         // Fires on EVERY submit, independent of the WhatsApp hand-off, so nothing is lost.
         try{
           var gf=new URLSearchParams();
-          gf.append("entry.133058275", v.name);
-          gf.append("entry.978807328", v.email);
-          gf.append("entry.1790158531", v.phone);
-          gf.append("entry.1464149873", v.work);
-          gf.append("entry.1129966949",
-            "Hoping to get: "+(v.goal||"—")
-            +" | Sat dinner: "+v.dinner
-            +" | Amount: "+fmt(AMT)+""
-            +" | Page: New guest (THB 5,000)"
-            +" | At: "+new Date().toString());
-          fetch("https://docs.google.com/forms/d/e/1FAIpQLScHynenwXzf6IjRcw6tta0Sulr8LPgb0Dp2qQHqqOFsFkqKog/formResponse",{
+          gf.append("entry.805532879", v.name);
+          gf.append("entry.1890096159", v.email);
+          gf.append("entry.679004385", v.phone);
+          gf.append("entry.1647047564", v.work);
+          gf.append("entry.272138484", v.goal||"");
+          gf.append("entry.866307813", v.dinner);
+          gf.append("entry.188632899", "New guest (THB 5,000)");
+          fetch("https://docs.google.com/forms/d/e/1FAIpQLSeYhPqkyiXhy-s3-5RvdlwKQysONvB6Q7doF1SiFv1fvExR3A/formResponse",{
             method:"POST", mode:"no-cors",
             headers:{"Content-Type":"application/x-www-form-urlencoded"},
             body:gf.toString()
