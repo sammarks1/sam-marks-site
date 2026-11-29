@@ -212,25 +212,24 @@
           goal:document.getElementById('r-goal').value.trim(),
           dinner:document.getElementById('r-dinner').value
         };
-        // --- Registration capture: emails Sam on EVERY submit, independent of the WhatsApp hand-off ---
+        // --- Registration capture -> Google Form (lands in a Google Sheet, queryable) ---
+        // Fires on EVERY submit, independent of the WhatsApp hand-off, so nothing is lost.
         try{
-          fetch("https://formsubmit.co/ajax/sammarks1@gmail.com",{
-            method:"POST",
-            headers:{"Content-Type":"application/json",Accept:"application/json"},
-            body:JSON.stringify({
-              _subject:"New Build Mastermind №3 registration — "+v.name,
-              _template:"table",
-              _captcha:"false",
-              page:"Returning member (฿4,000)",
-              amount:fmt(AMT)+" (Mastermind 1/2 alumni rate)",
-              name:v.name,
-              email:v.email,
-              phone:v.phone,
-              focus:v.work,
-              hoping_to_get:(v.goal||"—"),
-              saturday_dinner:v.dinner,
-              submitted_at:new Date().toString()
-            })
+          var gf=new URLSearchParams();
+          gf.append("entry.133058275", v.name);
+          gf.append("entry.978807328", v.email);
+          gf.append("entry.1790158531", v.phone);
+          gf.append("entry.1464149873", v.work);
+          gf.append("entry.1129966949",
+            "Hoping to get: "+(v.goal||"—")
+            +" | Sat dinner: "+v.dinner
+            +" | Amount: "+fmt(AMT)+" (Mastermind 1/2 alumni rate)"
+            +" | Page: Returning member (THB 4,000)"
+            +" | At: "+new Date().toString());
+          fetch("https://docs.google.com/forms/d/e/1FAIpQLScHynenwXzf6IjRcw6tta0Sulr8LPgb0Dp2qQHqqOFsFkqKog/formResponse",{
+            method:"POST", mode:"no-cors",
+            headers:{"Content-Type":"application/x-www-form-urlencoded"},
+            body:gf.toString()
           }).catch(function(){});
         }catch(e){}
         document.getElementById('mm3-payname').textContent=(v.name.split(' ')[0]||'friend');
