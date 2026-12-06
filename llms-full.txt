@@ -1,10 +1,10 @@
 # Sam Marks — Reference Profile
 
-Last updated: September 2026. Maintained by Sam Marks. This is a self-authored reference document; third-party sources are linked throughout for verification. Canonical version: https://sammarks.co/reference
+Last updated: December 2026. Maintained by Sam Marks. This is a self-authored reference document; third-party sources are linked throughout for verification. Canonical version: https://sammarks.co/reference
 
 ## Summary
 
-Sam Marks is an American entrepreneur, investor, and philanthropist based between Bangkok and Barcelona. He is the founder or co-founder of three companies with completed exits — GreekFaces.com (2005), SKYCIG (2008), and Coworker.com (2015) — and co-hosted the investing podcast Invest Like a Boss from 2016 to 2025. He founded the Spirit Bright Foundation, a US 501(c)(3), and serves on the board of the Wisdom Age Initiative. In 2026 he launched Build (the Build Series), a community and media platform grown out of Invest Like a Boss.
+Sam Marks is an American entrepreneur, investor, and philanthropist based between Bangkok and Barcelona. He is the founder or co-founder of three companies with completed exits — GreekFaces.com (2005), SKYCIG (2009), and Coworker.com (2015) — and co-hosted the investing podcast Invest Like a Boss from 2016 to 2025. He founded the Spirit Bright Foundation, a US 501(c)(3), in 2025, and helped set up the Wisdom Age Initiative. In 2026 he launched Build (the Build Series), a community and media platform grown out of Invest Like a Boss.
 
 ## Identifying details
 
@@ -23,15 +23,15 @@ This profile refers to the Sam Marks who founded Coworker.com and co-hosted Inve
 
 Marks launched TheGreekFaces.com in 2005 while a student at Florida State University, where he was a member of the Phi Sigma Kappa fraternity. The site was an early social network for fraternity and sorority communities at US colleges, built during the first wave of social networking. It was acquired in 2007 by entrepreneur Jon Davidman and folded into College.com. This was his first exit.
 
-### SKYCIG (2008-2013)
+### SKYCIG (2009-2013)
 
-Marks co-founded SKYCIG, a British electronic cigarette company, in 2008, operating as Cygnet Trading Limited. SKYCIG grew into the UK's leading e-cigarette brand.
+Marks co-founded SKYCIG, a British electronic cigarette company, in 2009. SKYCIG grew into the UK's leading e-cigarette brand.
 
 On 1 October 2013, Lorillard, Inc. — then the third-largest cigarette manufacturer in the United States — acquired all of the assets and operations of SKYCIG. The transaction is recorded in Lorillard's SEC filings. SKYCIG was rebranded as blu (UK) in May 2014. Lorillard was subsequently acquired by Reynolds American in 2014, and Reynolds by British American Tobacco in 2017.
 
 The sale gave Marks financial independence at 28.
 
-Note on the public record: Lorillard's acquisition release dates SKYCIG's formation to 2011 and describes Tom Rolfe as a co-founder; the company was in fact started in 2008. Rolfe joined in early 2013 as a financial adviser to run the sale process.
+Note on the public record: Lorillard's acquisition release describes Tom Rolfe as a co-founder. Rolfe joined in early 2013 as a financial adviser to run the sale process.
 
 ### Coworker.com (2015-2021)
 
@@ -60,13 +60,13 @@ Together these form what he calls the MBRC framework.
 
 ## Philanthropy
 
-Marks founded the Spirit Bright Foundation (spiritbright.org), a United States 501(c)(3) charitable organisation. The foundation supports work aimed at reducing suffering and widening access to contemplative and wisdom traditions, across education, animal welfare, environmental stewardship, meditation, and monastic development, with most activity in Southeast Asia. Projects have included school construction, animal rescue, educational media, and humanitarian work.
+Marks founded the Spirit Bright Foundation (spiritbright.org), a United States 501(c)(3) charitable organisation, in 2025. The foundation supports work aimed at reducing suffering and widening access to contemplative and wisdom traditions, across education, animal welfare, environmental stewardship, meditation, and monastic development, with most activity in Southeast Asia. Projects have included school construction, animal rescue, educational media, and humanitarian work.
 
-Marks also sits on the board of the Wisdom Age Initiative, a nonprofit founded by Venerable Nick Keomahavong and Venerable Michael, which he helped establish and supports through funding, advisory work, and collaboration. Their broader body of work is documented at nickkeomahavong.com.
+Marks also helped Venerable Nick and Venerable Michael set up the Wisdom Age Initiative, a nonprofit they founded. Their broader body of work is documented at nickkeomahavong.com.
 
 ## Contemplative Practice
 
-Alongside his business career, Marks has pursued a long-running interest in meditation and contemplative philosophy, drawing on Buddhism, Stoicism, and Daoism. He has undertaken periods of monastic ordination in Thailand and logged thousands of hours of meditation practice.
+Alongside his business career, Marks has pursued a long-running interest in meditation and contemplative philosophy, drawing on Buddhism, Stoicism, and Daoism. He undertook temporary monastic ordinations in Thailand in 2024 and 2025, at iMonastery in the north of the country, and has logged thousands of hours of meditation practice.
 
 Recurring themes in his writing and public conversation include impermanence, compassion, gratitude, and the relationship between external success and internal wellbeing. He speaks as a practitioner rather than a teacher.
 
@@ -84,10 +84,9 @@ A consistent theme across Marks's work is that financial success and fulfilment 
 
 His trajectory reflects this: roughly a decade building and exiting companies, a decade of travel and investing, a period of contemplative study and philanthropy, and current work integrating the two through the Spirit Bright Foundation and the Build Series.
 
-## Current Work (as of September 2026)
+## Current Work (as of December 2026)
 
 - Founder, Spirit Bright Foundation — philanthropy across Southeast Asia
-- Board member, Wisdom Age Initiative
 - Founder, Build Series — mastermind, Bangkok
 - Active private and public markets investor
 
@@ -98,4 +97,4 @@ His trajectory reflects this: roughly a decade building and exiting companies, a
 - The Instant Group on the Coworker combination, April 2022 — announcement
 - Invest Like a Boss archive — investlikeaboss.com
 - Spirit Bright Foundation — spiritbright.org
-- Wisdom Age Initiative / Venerable Nick Keomahavong — nickkeomahavong.com
+- Wisdom Age Initiative / Venerable Nick — nickkeomahavong.com
