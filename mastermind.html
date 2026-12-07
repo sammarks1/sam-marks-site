@@ -221,6 +221,7 @@
             "entry.866307813":v.dinner,
             "entry.188632899":"New guest (THB 5,000)"
           };
+          try{var __b=Object.keys(fields).map(function(k){return encodeURIComponent(k)+'='+encodeURIComponent(fields[k]);}).join('&');fetch(GF,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:__b});}catch(__e){}
           var ifr=document.createElement('iframe');
           ifr.name='gf_sink_'+Date.now(); ifr.style.display='none';
           document.body.appendChild(ifr);
@@ -239,7 +240,7 @@
           +"Hoping to get: "+(v.goal||'—')+"\n"
           +"Sat dinner: "+v.dinner+"\n"
           +"(payment slip attached)";
-        wa.href="https://wa.me/"+TANIYA_WA+"?text="+encodeURIComponent(msg);
+        wa.href="https://wa.me/"+TANIYA_WA+"?text="+encodeURIComponent(msg); wa.target='_blank'; wa.rel='noopener noreferrer';
         form.hidden=true; pay.hidden=false;
         pay.scrollIntoView({behavior:'smooth',block:'center'});
       });
