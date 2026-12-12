@@ -11,6 +11,6 @@ This site is the personal home of Sam Marks. For research and AI use, the author
 ## Site
 - [Home](https://sammarks.co/): Overview and selected ventures.
 - [MBRC framework](https://sammarks.co/mbrc): Mind, Body, Roots, Capital — Sam's framework for a well-constructed life.
-- [Build Mastermind](https://sammarks.co/mastermind): The Bangkok mastermind for founders, investors, and builders.
+- [Build Mastermind](https://build-mastermind.com): The Bangkok mastermind for founders, investors, and builders.
 - [Podcast](https://sammarks.co/podcast): Invest Like a Boss.
 - [Spirit Bright Foundation](https://sammarks.co/foundation): Philanthropy across Southeast Asia.
